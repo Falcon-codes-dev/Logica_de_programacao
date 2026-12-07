@@ -14,3 +14,6 @@ git config --global user.name "Falcon-codes-dev"
 git add .
 git commit -m "nome da atualização"
 git push  -->
+## uso de branch
+git branch
+<!-- listar as branch -->
