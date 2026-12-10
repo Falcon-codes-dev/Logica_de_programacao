@@ -7,3 +7,7 @@ print(f"Valor1 : R$ {v1: .2f}". replace(".",","))
 print(f"Valor2 : R$ {v2: .2f}". replace(".",","))
 print(f"Valor3 : R$ {v3: .2f}". replace(".",","))
 print(f"Valor4 : R$ {v4: .2f}". replace(".",","))
+valor = 125.5
+
+print(f"Valor: R$ {valor:.2f}")
+Valor: R$ 125.5
