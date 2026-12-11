@@ -1,0 +1,13 @@
+string = "ismaelclaudio772@gmail.com
+contar = len(string) #len contar caracteres 
+posicaoini = string[0]
+posicaofin = string[-1]
+partestring = string[0:3]
+maiuscula = string.upper()
+minuscula = string.lower()
+busca = input("Pesquisar na string por: ")
+print(f"A string:{string} possue {contar} letras")
+print(f"A letra inicial: {posicaoini}")
+print(f"A última letra: {posicaofin}")
+print(f"A três primeiras letras: {partestring}")
+print(f"A busca por {busca} na string é : {resultado}"
